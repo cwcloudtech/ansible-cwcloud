@@ -1,10 +1,13 @@
+# The mirror rules of Gitness wait for a green pipeline before they push to GitHub and gitlab.com: without any job,
+# nothing would be mirrored.
 stages:
-  - publish
+  - check
 
-mirror:
-  stage: publish
+check:
+  stage: check
   script:
-    - setsid ./ci/mirror.sh
+    - test -s defaults/main.yml
+    - test -s tasks/main.yml
   only:
     - /^(main.*)$/
   tags:

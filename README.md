@@ -14,5 +14,5 @@ More informations here if you need support: https://www.cwcloud.tech/docs
 ## Git repositories
 
 * Main repo: https://gitlab.comwork.io/oss/ansible-iac/cloud.git
-* Github mirror: https://github.com/comworkio/ansible-cwcloud.git
-* Gitlab mirror: https://gitlab.com/ineumann/ansible-cwcloud.git
+* Github mirror: https://github.com/cwcloudtech/ansible-cwcloud.git
+* Gitlab mirror: https://gitlab.com/cwcloudtech/ansible-cwcloud.git
